@@ -1,0 +1,10 @@
+<!doctype html>
+<html>
+  <head><title>{{ book.title }}</title></head>
+  <body>
+    <h1>{{ book.title | highlight(term) }}</h1>
+    <p class="author">{{ book.author }}</p>
+    <p class="description">{{ book.description | highlight(term) }}</p>
+    <p class="price">${{ book.price }}</p>
+  </body>
+</html>
